@@ -47,8 +47,25 @@ La descarga se puede realizar en: https://www.apachefriends.org/es/index.html
 **Google Chrome o Firefox:**
 Se pueden descargar respectivamente en: https://www.google.com.mx/chrome/?brand=CHBD&gclid=Cj0KCQjw9ZzzBRCKARIsANwXaeL06Xak8EXfmCNKivKM7pIv2rLiUD3FtWcK56q9ZDuCGloT_XXMIc0aAh87EALw_wcB&gclsrc=aw.ds y https://www.mozilla.org/es-MX/firefox/new/
 
-
 ## Uso
+
+**Usuarios finales (Administradores)**
+Como en esta etapa se trabajó en la funcionalidad, en este manual se mostrarán los prototipos de la interfaz con la que trabajará el usuario.
+
+Inicio de sesión a través de usuario y contraseña.
+![alt text](https://github.com/LuzKerenO/MedicionProductividad/blob/master/Imagenes/Web%201920%20%E2%80%93%202.png)
+Tablero con secciones Métricas, Bonos, Empleados y Registro mensual.
+![alt text](https://github.com/LuzKerenO/MedicionProductividad/blob/master/Imagenes/Web%201920%20%E2%80%93%201.png)
+Apartado de métricas del mes.
+![alt text](https://github.com/LuzKerenO/MedicionProductividad/blob/master/Imagenes/Web%201920%20%E2%80%93%203.png)
+Apartado de bonos.
+![alt text](https://github.com/LuzKerenO/MedicionProductividad/blob/master/Imagenes/Web%201920%20%E2%80%93%205.png)
+Apartado de empleados.
+![alt text](https://github.com/LuzKerenO/MedicionProductividad/blob/master/Imagenes/Web%201920%20%E2%80%93%207.png)
+Historial de empleado.
+![alt text](https://github.com/LuzKerenO/MedicionProductividad/blob/master/Imagenes/Web%201920%20%E2%80%93%208.png)
+Registro mensual.
+![alt text](https://github.com/LuzKerenO/MedicionProductividad/blob/master/Imagenes/Web%201920%20%E2%80%93%209.png)
 
 ## Contribución
 
