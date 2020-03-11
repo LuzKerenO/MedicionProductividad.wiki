@@ -66,8 +66,32 @@ Historial de empleado.
 ![alt text](https://github.com/LuzKerenO/MedicionProductividad/blob/master/Imagenes/Web%201920%20%E2%80%93%208.png)
 Registro mensual.
 ![alt text](https://github.com/LuzKerenO/MedicionProductividad/blob/master/Imagenes/Web%201920%20%E2%80%93%209.png)
-
 ## Contribución
+**Clonar un repositorio**
+
+Para clonar un repositorio, primero se debe instalar GitBash  en nuestra computadora, y nos dirimos a la dirección del repositorio en el navegador. Damos click en el botón de Clone or download para obtener la URL del repositorio.
+
+![alt text](https://github.com/LuzKerenO/MedicionProductividad/blob/master/Imagenes/clone.png)
+
+En Git Bash escribimos el comando "git clone" y pegamos la dirección copiada del repositorio.
+**Crear branch**
+
+Nos dirigimos al repositorio en el botón de Branch, le damos click y comenzamos a escribir el nombre que queremos darle al branch, si este no existe aparece la opción "Create branch"
+
+![alt text](https://github.com/LuzKerenO/MedicionProductividad/blob/master/Imagenes/branch.png)
+
+**Enviar pull request**
+
+Nos dirigimos a la pestaña Pull Requests, y damos click en el botón New pull request. Para que sea posible, debe haber cambios entre los branches que se desea realizar el Pull request.
+
+![alt text](https://github.com/LuzKerenO/MedicionProductividad/blob/master/Imagenes/pull%20request.png)
+
+**Merge**
+
+En el apartado de Pull Requests, podemos revisar las solicitudes de Pull Request, y si no existen conflictos, aparece la opción de Merge.
+
+![alt text](https://github.com/LuzKerenO/MedicionProductividad/blob/master/Imagenes/merge.png)
+
 
 ## Roadmap
 
