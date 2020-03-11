@@ -95,4 +95,6 @@ En el apartado de Pull Requests, podemos revisar las solicitudes de Pull Request
 
 ## Roadmap
 
+Durante la fase II de este proyecto, se trabajará en la construcción de una Web App con Java, por lo que se trabajará en los controladores y las vistas del proyecto, así como la conexión a base de datos.
+
 
