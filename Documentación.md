@@ -9,7 +9,7 @@ Versión de Java JDK8.
 
 Para la instalación del software será necesario contar con una computadora para realizar el hosteo. La computadora deberá contar con los requerimientos señalados (JDK 8, navegador Google Chrome o Firefox) y que pueda ejecutar Glassfish.
 
-Se tiene que instalar la base de datos, se recomienda administrar a través de phpMyAdmin, para ello se puede instalar Xampp a través de: https://www.apachefriends.org/es/index.html
+Se tiene que instalar la base de datos, se recomienda administrar a través de phpMyAdmin con Xampp.
 
 Se ejecuta Xampp, se abre el navegador y se abre el localhost/dashboard, se selecciona phpMyAdmin y se importa la base de datos. 
 
@@ -31,6 +31,22 @@ Algunas de las pruebas para probar la funcionalidad son:
 
 
 ## Configuración
+
+**Glassfish:** 
+La descarga se puede realizar en: https://javaee.github.io/glassfish/
+
+**JDK 8:**
+La descarga se puede realizar en: https://www.oracle.com/java/technologies/javase-jdk8-downloads.html
+
+**Java EE 8:**
+La descarga se puede realizar en: https://www.oracle.com/mx/java/technologies/java-ee-glance.html
+
+**Xampp:**
+La descarga se puede realizar en: https://www.apachefriends.org/es/index.html
+
+**Google Chrome o Firefox:**
+Se pueden descargar respectivamente en: https://www.google.com.mx/chrome/?brand=CHBD&gclid=Cj0KCQjw9ZzzBRCKARIsANwXaeL06Xak8EXfmCNKivKM7pIv2rLiUD3FtWcK56q9ZDuCGloT_XXMIc0aAh87EALw_wcB&gclsrc=aw.ds y https://www.mozilla.org/es-MX/firefox/new/
+
 
 ## Uso
 
